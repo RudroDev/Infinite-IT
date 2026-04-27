@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true
+  },
+  "firebaseConfig": {
+    "apiKey": "AIzaSyAp6Oo_FYNzBnJd1evl9la49or_Y9JHQGU",
+    "authDomain": "infiniteit-portal.firebaseapp.com",
+    "projectId": "infiniteit-portal",
+    "storageBucket": "infiniteit-portal.firebasestorage.app",
+    "messagingSenderId": "1086173728120",
+    "appId": "1:1086173728120:web:3501a26a831dd6eb474c8d",
+    "measurementId": "G-WH9KNRYMD3"
+  }
+}
